@@ -3,22 +3,20 @@
 List of team members and their roles.
 
 ## Ethan Ney
-
-* implementation of CV model
-* LiDAR
-* calculating desired break percentage (for now 0% or 100%)
-* sending request to break controller
-* streaming detected obstacle frames to base station
-* building/3D printing break
+* Procuring components
+* Image collection and labelling
+* Training of YOLO model for image detection
+* Implementation of CUDA/TensorRT inference
+* Incorporating LiDAR data and sensor fusion
+* 3D printing and assembling brake lever
+* Implementing MQTT connection between Brake Controller and Base Station
+* Implementing potentiometer reading, stepper motor control and LED indicator
 
 
 ## Jack Mills
-
-Jack is responsible for the three subsystems: the dashboard, the base station, and the break
-controller. He is responsible for implementing the web dashboard, ensuring it is able to display the
-current state of the system and send break requests to the break controller. He is responsible for
-the implementation of the base station, ensuring it can receive system state information from the
-computer vision and break controller boards, and sending break requests to the break controller when
-delivered from the dashboard. He is also responsible for the break controller, ensuring it can
-receive and act on break requests, with the right priority, and properly control and receive
-feedback from the break.
+* Image collection and labelling
+* Establishing ZeroMQ connection between Jetson Sensor Board and Base Station
+* Designing and implementing GUI application on Base Station 
+* Assembling brake lever
+* Calculating desired break percentage (for now 0% or 100%)
+* Implementing potentiometer reading, stepper motor control and LED indicator
