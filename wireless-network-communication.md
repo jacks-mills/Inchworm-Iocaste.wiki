@@ -31,12 +31,3 @@ sequenceDiagram
     B->>C: brake request
     C->>B: brake state
 ```
-
-<!--
-```mermaid
-graph LR
-    A[Brake Controller] -->|brake state| R[Base Station]
-    B[Sensor Board] -->|obstacle frame| R
-    R -->|brake request| A
-```
--->
