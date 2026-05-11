@@ -1,3 +1,1 @@
-Provide a scenario in which your system can operate.
-Consider what DIKW Pyramid layers that your system can contribute to.
-https://www.youtube.com/watch?app=desktop&v=u9DoQ9gY4z4
+![DIKW Diagram](https://github.com/jacks-mills/Inchworm-Iocaste/blob/e7d28891f6db3ea68649b84199901c3f7e214a20/Dikw.png)
