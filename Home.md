@@ -4,8 +4,6 @@ Authours:
 * Ethan Ney
 * Jack Mills
 
-See [[Roles|roles]] for more.
-
 
 ## PROJECT OVERVIEW
 In short, our project is the following:
