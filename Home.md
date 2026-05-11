@@ -10,23 +10,23 @@ In short, our project is the following:
 
 ![](./pov-our-project.png)
 
-For our project, we are developing a computer-vision based obstacle detection and automatic breaking
+For our project, we are developing a computer-vision based obstacle detection and automatic braking
 system for trains. A train can take up to 2 kilometres to stop [^1], meaning for a human driver to
 safely stop a train, they must see an obstacle when they are more than 2 kilometres away. This
 represents a safety risk, as it is harder for human conductors to notice obstacles that are farther
 away, and limits the speed trains can travel and safely avoid collisions. To address this, our
 project aims to develop a computer-vision based system to detect obstacles at longer distances, and
-break automatically, increasing train safety.
+brake automatically, increasing train safety.
 
 At a high level, the system will utilise a You Only Look Once (YOLO) computer vision model, running
 on a Jetson NX Board using a Arducam camera, which will detect and classify obstacles. Then a
 Slamtec RPLIDAR C1 LiDAR will measure the distance to the obstacle, which is used to determine the
-adequate break pressure to stop safely. The break pressure is fed to a break controller board, an
-ESP-32 S3, which notifies the driver and automatically pulls the break lever, stopping the train.
-Via the MQTT protocol, the system state is wirelessly sent to a base station which can be used to
-monitor the system via its web dashboard. The dashboard displays the break pressure and a feed from
-the Arducam camera used for object detection. If necessary, the dashboard can also remotely break
-the train. For more details on the system design, see these pages.
+adequate brake pressure to stop safely. The brake pressure is fed to a brake controller board, an
+ESP-32 S3, which notifies the driver and automatically pulls the brake lever, stopping the train.
+Via the websockets protocol, the system state is wirelessly sent to a base station from the brake
+controller which can be used to monitor the system via its web dashboard. Additionally, the Jetson
+NX board will use ZeroMQ to stream i'ts camera feed to the web dashboard. If necessary, the
+dashboard can also remotely brake the train. For more details on the system design, see these pages.
 
 * [[Deliverables and Key Performance Indicators]]
 * [[System Overview]]
