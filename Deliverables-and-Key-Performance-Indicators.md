@@ -1,4 +1,4 @@
-# Deliverables And Performance Indicators
+# Deliverables and Key Performance Indicators
 
 Below is a table of deliverables, their corresponding performance indicators used to measure their
 achievement.
