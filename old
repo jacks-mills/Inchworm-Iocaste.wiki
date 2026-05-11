@@ -1,0 +1,37 @@
+
+
+## 
+
+Topic: F) Embedded AI Board Topics
+
+Our topic is to develope and automatic breaking system for trains.
+* Conductors cannot see far enough to see obstacles in time to break and avoid a collision
+* Automated system *can* see far enough, and break earlier, justifying the project
+* Trains already communicate their state back to a central location, makes sense to also communicate
+  break status back to central, and to engage the break remotely if necessary
+
+
+
+
+### SENSORS
+* Camera
+* rotary sensor at pivot to detect angle?
+* linear sensor to measure actuator extension?
+
+### ACTUATORS
+* linear actuator (for automatically pulling break/lever)
+
+### WIRELESS NETWORKING
+* between break and base station
+
+### ALGORITHMS
+* Yolo machine learning (should be more specific, about why version of Yolo and other such details)
+
+### WEB DASHBOARD
+* Display break state
+* Display detection state
+* Control break remotely
+
+### DEVICES (not in rubric but useful)
+* Jetson (break)
+* Xiao ble (base station)

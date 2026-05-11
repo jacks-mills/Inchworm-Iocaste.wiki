@@ -3,15 +3,44 @@
 Breakdown of the wireless communication required for the project.
 
 ## Protocol
-To communicate between the base station and the brake controller a MQTT connection will be established with the base station as the host and the brake controller as the client. MQTT has been chosen for it's reliability requiring acknowledgement from both sides of the connection. The data will be transmitted via JSON packets. The connection between the sensor board and the brake controller will follow a similar setup with the exception being that the connection will be wired communicating over USB/UART serial. This ensures a robust connection with optimal speed for data transfer between the sensor board and brake controller. The following topics will be established with the transmitting device and JSON packet structure listed: 
-* Brake Requests - Base Station
 
-* System State - Brake Controller
+For communication between the Base Station and the Brake Controller, the web socket libray was
+chosen. Web Sockets prioritises low-latency and message flexibility and control. Serialised JSON
+will be used as the contents of messages, and will have the following structure.
 
-For communications between the sensor board and the base station, communications will be over ZeroMQ for its flexibility and high-frame-rate. The following messages will be sent over this connection:
-* Output of Image Detection - Jetson Sensor Board
+```
+# Brake state message
+{
+    "message type": "brake state",
+    "data": <brake percentage>
+}
 
-* Control Signals - Base Station
+# Brake request message
+{
+    "message type": "break request",
+    "data": <brake percentage>
+}
+
+```
+
+The connection between the sensor board and the brake controller will follow a similar setup with
+the exception being that the connection will be wired communicating over USB/UART serial. This
+ensures a robust connection with optimal speed for data transfer between the sensor board and brake
+controller. Communication between the sensor board and brake controller will use the brake state and
+brake request messages.
+
+For communications between the sensor board and the base station, communications will be over ZeroMQ
+for its flexibility and high-frame-rate. The sensor board will stream its camera visuals to the base
+station to be displayed via the web dashboard, this is the message format that will be used.
+
+```
+# CV image message
+{
+    "message type": "image",
+    "data" : [<byte array>]
+}
+
+```
 
 ## Topology
 There are three end points for wireless communication:
