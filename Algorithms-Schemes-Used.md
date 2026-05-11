@@ -1,4 +1,4 @@
-#Machine Learning Approach
+# Machine Learning Approach
 
 YOLO v# architecture will be used for detection on camera frames. 
 The model will be trained using the Ultralytics library. 
