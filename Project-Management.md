@@ -35,15 +35,7 @@ gantt
 List of team members and their roles.
 
 ## Ethan Ney
-* Procuring components
-* Image collection and labelling
-* Training of YOLO model for image detection
-* Implementation of CUDA/TensorRT inference
-* Incorporating LiDAR data and sensor fusion
-* 3D printing and assembling brake lever
-* Implementing MQTT (web socket now) connection between Brake Controller and Base Station
-* Implementing potentiometer reading, stepper motor control and LED indicator
-
+Ethan and Jack will share responsibility for collecting and labelling model training data and assembling and developing the brake lever system. Ethan will be responsible for procuring components, training the YOLO v8 model and C++ CUDA/TensorRT inference and incorporating LiDAR data for a basic sensor fusion to determine distance of object. 
 
 ## Jack Mills
 
