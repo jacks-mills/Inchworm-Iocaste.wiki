@@ -23,7 +23,7 @@ on a Jetson NX Board using a Arducam camera, which will detect and classify obst
 Slamtec RPLIDAR C1 LiDAR will measure the distance to the obstacle, which is used to determine the
 adequate brake pressure to stop safely. The brake pressure is fed to a brake controller board, an
 ESP-32 S3, which notifies the driver and automatically pulls the brake lever, stopping the train.
-Via the websockets protocol, the system state is wirelessly sent to a base station from the brake
+Via the websockets API, the system state is wirelessly sent to a base station from the brake
 controller which can be used to monitor the system via its web dashboard. Additionally, the Jetson
 NX board will use ZeroMQ to stream i'ts camera feed to the web dashboard. If necessary, the
 dashboard can also remotely brake the train. For more details on the system design, see these pages.
