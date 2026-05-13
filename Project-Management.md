@@ -3,7 +3,6 @@
 A timeline of the tasks required to finish the project.
 
 ```mermaid
-%%{init: { 'theme': 'base', 'gantt': { 'titleFontSize': 20, 'barHeight': 30, 'fontSize': 12, 'labelFontSize': 12, 'leftPadding': 150 }, 'themeVariables': { 'ganttTaskTextDarkColor': '#FFFFFF', 'ganttTaskTextColor': '#FFFFFF', 'ganttTaskTextFontSize': '12px' } } }%%
 gantt
     dateFormat  YYYY-MM-DD
     title Inchworm Iocaste Project Timeline
