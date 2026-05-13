@@ -1,4 +1,4 @@
-![DIKW Diagram](https://github.com/jacks-mills/Inchworm-Iocaste/blob/e7d28891f6db3ea68649b84199901c3f7e214a20/Dikw.png)
+![DIKW Diagram](https://github.com/jacks-mills/Inchworm-Iocaste/blob/e7d28891f6db3ea68649b84199901c3f7e214a20/Dikw_new.png)
 
 # Data
 This is the collected data that is useful for information and knowledge including:
