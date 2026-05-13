@@ -30,14 +30,18 @@ controller. Communication between the sensor board and brake controller will use
 brake request messages.
 
 For communications between the sensor board and the base station, communications will be over ZeroMQ
-for its flexibility and high-frame-rate. The sensor board will stream its camera visuals to the base
-station to be displayed via the web dashboard, this is the message format that will be used.
+for its flexibility and high-frame-rate. The sensor board will stream its camera visuals and
+distance-to-object to the base station to be displayed via the web dashboard, this is the message
+format that will be used.
 
 ```
 # CV image message
 {
-    "message type": "image",
-    "data" : [<byte array>]
+    "message type": "image and distance",
+    "data" : {
+        "image": [<byte array>],
+        "distance": <distance int>
+    }
 }
 
 ```
