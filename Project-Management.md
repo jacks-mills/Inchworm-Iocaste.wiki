@@ -32,7 +32,8 @@ gantt
     section Implement Base Station
     Implement Web Socket Host                        :a4_1, 2026-05-13, 4d
     Implement ZeroMQ communications                  :a4_2, 2026-05-15, 5d
-    Write web dashboard application                  :a4_3, after a4_1, 5d```
+    Write web dashboard application                  :a4_3, after a4_1, 5d
+```
 
 # Roles
 
