@@ -3,6 +3,7 @@
 A timeline of the tasks required to finish the project.
 
 ```mermaid
+%%{init: { 'theme': 'base', 'gantt': { 'titleFontSize': 20, 'barHeight': 25, 'fontSize': 14, 'labelFontSize': 14, 'leftPadding': 280 }, 'themeVariables': { 'ganttTaskTextDarkColor': '#FFFFFF', 'ganttTaskTextColor': '#FFFFFF' } } }%%
 gantt
     dateFormat  YYYY-MM-DD
     title Inchworm Iocaste Project Timeline
@@ -14,7 +15,7 @@ gantt
     Test LiDAR distance sensing                      :a1_3, 2026-05-13, 2d
     Develop C++ CUDA/TensorRT Inference              :a1_4, after a1_2, 4d
     Implement ZeroMQ communications                  :a1_6, 2026-05-15, 5d
-    Integrate Frame Trans. and Distance Meas.        :a1_5, after a1_4, 2d
+    Integrate Frame Trans. & Dist. Meas.             :a1_5, after a1_4, 2d
 
     section Implement Brake Hardware
     3D print components                              :a2_1, 2026-05-13, 2d
@@ -31,8 +32,7 @@ gantt
     section Implement Base Station
     Implement Web Socket Host                        :a4_1, 2026-05-13, 4d
     Implement ZeroMQ communications                  :a4_2, 2026-05-15, 5d
-    Write web dashboard application                  :a4_3, after a4_1, 5d
-```
+    Write web dashboard application                  :a4_3, after a4_1, 5d```
 
 # Roles
 
